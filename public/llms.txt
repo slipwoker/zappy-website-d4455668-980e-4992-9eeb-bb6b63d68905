@@ -1,0 +1,47 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### Home
+https://example.com
+World Driving redefines world class driving with ultra-luxury European road adventures built for elite, licensed thrill-seekers. Your road. Your legend. Starts here.
+
+### Journeys
+https://example.com/journeys
+Explore bespoke European driving journeys engineered for world class driving excellence. Every route is a masterpiece — curated roads, elite supercars, zero compromises. Claim your journey.
+
+### Experience
+https://example.com/experience
+The World Driving experience is pure automotive theatre — high-performance machines, iconic European passes, and white-glove service that turns every drive into an unforgettable world class driving moment.
+
+### Contact
+https://example.com/contact
+Ready to command Europe&#39;s greatest roads? Contact World Driving today and let our concierge architects craft your exclusive, world class driving adventure — tailored entirely to you.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
